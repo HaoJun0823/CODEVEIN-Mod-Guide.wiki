@@ -1,4 +1,4 @@
-# A Litte Video:[https://youtu.be/UW1NVZS4L_U](https://youtu.be/UW1NVZS4L_U)
+# A Littie Video:[https://youtu.be/UW1NVZS4L_U](https://youtu.be/UW1NVZS4L_U)
 
 Guys, let me talk about how to modify the attributes and requirements of blood codes and equipment.
 This is relatively simple but requires careful work. I am modifying uasset by modifying the binary (Hex Hack). So there are still limitations.
