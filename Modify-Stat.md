@@ -41,11 +41,11 @@ Then, we can open the Hxd Hex Editor and start modifying.
 
 Don't panic, **we use Ctrl+F (or "Search" under the "Edit" menu) to open the search interface:**
 
-[Find](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/1.png)
+[Find](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/6.png)
 
 **After inputting two "::", select "all" in "Find Directory", and finally, click the "Search All" button.**
 
-![https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/7.png](Results)
+![Result](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/7.png)
 
 **You can see the result at the bottom, which is what we want to modify.**
 
