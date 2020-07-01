@@ -33,22 +33,22 @@ Then, we can open the Hxd Hex Editor and start modifying.
 
 ![HxD](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/4.png)
 
-3. Replace content
+# 3. Replace content
 
-We only open uasset (uexp guarantees compatibility for subsequent version updates),
+**We only open uasset (uexp guarantees compatibility for subsequent version updates),**
 
 ![Open the uasset file](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/5.png)
 
-Don't panic, we use Ctrl+F (or "Search" under the "Edit" menu) to open the search interface:
+Don't panic, **we use Ctrl+F (or "Search" under the "Edit" menu) to open the search interface:**
 
-6.png
+[Find](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/1.png)
 
-After inputting two "::", select "all" in "Find Directory", and finally, click the "Search All" button.
+**After inputting two "::", select "all" in "Find Directory", and finally, click the "Search All" button.**
 
-7.png
+![https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/7.png](Results)
 
-You can see the result at the bottom, which is what we want to modify.
+**You can see the result at the bottom, which is what we want to modify.**
 
 The way to refer to objects in C++ is ::, so we can replace these sub-references.
 
-Note: As you can see, these references are not repeated, because this is not the actual attribute value definition, so when you replace C_Plus with S_Plus, the game will replace all C+ of the equipment with S+, whether it is in The attribute is still required.
+**Note: As you can see, these references are not repeated, because this is not the actual attribute value definition, so when you replace C_Plus with S_Plus, the game will replace all C+ of the equipment with S+, whether it is in The attribute is still required.**
