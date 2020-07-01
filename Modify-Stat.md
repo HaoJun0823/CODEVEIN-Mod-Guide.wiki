@@ -92,7 +92,7 @@ Let's switch to DA_BloodCode_JounoRokugai, because this blood code has an E+ att
 
 **We can click on the entry in the search results to quickly locate, then we find ECharacterAttributeRank::D_Plus, pay attention, and select from after ::, and avoid copying to the last four digits (20 00 00 00 or 16 00 00 00 or 1B 00 00 00)**
 
-[https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/9.png](Copy)
+![Copy](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/9.png)
 
 ![Don't need care that.](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/10.png)
 
