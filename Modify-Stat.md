@@ -4,7 +4,7 @@ This is relatively simple but requires careful work. I am modifying uasset by mo
 **You need to prepare a Hex Editor, I use HxD Hex Editor ([https://mh-nexus.de/en/hxd/](https://mh-nexus.de/en/hxd/)), which is free and useful, when you install it, we can start:**
 
 # 1. Unlock the game's data file.
-Just use Umodel, the content we want to unzip is: {Umodel directory}
+Just use Umodel, the content we want to export is: {Umodel directory}
 \Game\Characters\Blueprints\Player
 
 ![Umodel ](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/1.png)
