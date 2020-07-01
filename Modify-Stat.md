@@ -76,5 +76,53 @@ So you can find the following from the search box:
 **Note that because of the offset problem, you can only modify the content of the same length, so we can not change D to any Plus, nor can we change D_Plus to D.**
 
 **After knowing these plans, please open the file containing S_Plus, S, and E_Plus in the game, and I will start with the blood code:**
+DA_BloodCode_JounoRokugai.uasset
+DLC\DA_BloodCode_DLC_Hannibal.uasset
+DLC\DA_BloodCode_DLC_Strength.uasset
+
+Please use HxD to open these three files and search the same as above::
+
+Let’s first demonstrate how to replace D_Plus with E_Plus
+
+Let's switch to DA_BloodCode_JounoRokugai, because this blood code has an E+ attribute, we need to copy the E_Plus of this blood code and the following references to replace D_Plus.
+
+![Find](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/8.png)
+
+We can click on the entry in the search results to quickly locate, then we find ECharacterAttributeRank::D_Plus, pay attention, and select from after ::, and avoid copying to the last four digits (20 00 00 00 or 16 00 00 00 or 1B 00 00 00)
+
+[https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/9.png](Copy)
+
+![Don't need care that.](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/10.png)
+
+Then we go back to DA_JinkakuArticle_Gauntlet9, find D_Plus, also select it, and then Ctrl+V, replace. When you replace it successfully, the text will turn red and the message box will not pop up.
+
+![paste](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/11.png)
+
+Now you can save it, which means success.
+
+Repeat the above operation, copy S replacement from DA_BloodCode_DLC_Hannibal and S_Plus replacement from DA_BloodCode_DLC_Strength, and we can happily end.
+
+![Paste all!](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/8.png)
+
+When you have all changed, the file should be as follows:
+
+Then save! This file is ready! Go pack now!
+
+![Package!](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/13.png)
+
+Why are there three files for packaging? Because HxD will help you back up, please delete the uasset file it backs up.
+
+Now go to the game.
+
+![ummm...](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/14.png)
+
+As you can see, the effect is not ideal... the content of our replacement has become confusing, and some equipment is indeed the case, but if you follow this tutorial to replace the blood code, there is no problem.
+
+This is all, pay attention to the following issues:
+
+Plus can only be replaced with Plus, and ordinary ones can only be replaced with ordinary ones. This is a problem of position offset.
+
+Avoid 20 00 00 00 or 16 00 00 00 or 1B 00 00 00.
+
 
 
