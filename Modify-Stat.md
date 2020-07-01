@@ -18,7 +18,7 @@ This time we demonstrate how to modify the eclipse minions, this is located in: 
 
 ![The exported file](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/2.png)
 
-**We need two files, uasset (index) and uexp (data?),**** and the target of our modification will always start with "DA_", please ignore "BP_", because I don't know how to explain those files.**
+**We need two files, uasset (index) and uexp (data?),** ** and the target of our modification will always start with "DA_", please ignore "BP_", because I don't know how to explain those files.**
 
 Copy these two files, and then create a package Mod file path, used to cover the original file of the game, this file path should be like this:
 
