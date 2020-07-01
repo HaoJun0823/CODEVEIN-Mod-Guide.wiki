@@ -49,6 +49,32 @@ Don't panic, **we use Ctrl+F (or "Search" under the "Edit" menu) to open the sea
 
 **You can see the result at the bottom, which is what we want to modify.**
 
-The way to refer to objects in C++ is ::, so we can replace these sub-references.
+_Principle: The way to refer to objects in C++ is ::, so we can replace these sub-references._
+
+You can quickly query the data you need from [https://sethclydesdale.github.io/code-vein-builder](https://sethclydesdale.github.io/code-vein-builder):
+
+**This piece of equipment has the following attributes:**
+
+**demand:**
+**STR D+ MND D+**
+
+**Increase:**
+**STR C+ DEX E MND C+ D**
+
+So you can find the following from the search box:
+
+**ECharacterAttributeRank::B_Plus**
+**ECharacterAttributeRank::D_Plus**
+**ECharacterAttributeRank::C_Plus**
+**ECharacterAttributeRank::E**
+**ECharacterAttributeRank::D**
 
 **Note: As you can see, these references are not repeated, because this is not the actual attribute value definition, so when you replace C_Plus with S_Plus, the game will replace all C+ of the equipment with S+, whether it is in The attribute is still required.**
+
+**After knowing these, you can start to modify, I plan to change D_Plus to E_Plus, D and E to S, B_Plus and C_Plus to S_Plus.**
+
+**Note that because of the offset problem, you can only modify the content of the same length, so we can not change D to any Plus, nor can we change D_Plus to D.**
+
+**After knowing these plans, please open the file containing S_Plus, S, and E_Plus in the game, and I will start with the blood code:**
+
+
