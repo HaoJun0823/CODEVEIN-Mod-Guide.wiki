@@ -1,9 +1,11 @@
+# A Litte Video:[https://youtu.be/UW1NVZS4L_U](https://youtu.be/UW1NVZS4L_U)
+
 Guys, let me talk about how to modify the attributes and requirements of blood codes and equipment.
 This is relatively simple but requires careful work. I am modifying uasset by modifying the binary (Hex Hack). So there are still limitations.
 
 **You need to prepare a Hex Editor, I use HxD Hex Editor ([https://mh-nexus.de/en/hxd/](https://mh-nexus.de/en/hxd/)), which is free and useful, when you install it, we can start:**
 
-# 1. Unlock the game's data file.
+# 1. Export the game's data file.
 Just use Umodel, the content we want to export is: {Umodel directory}
 \Game\Characters\Blueprints\Player
 
@@ -41,7 +43,7 @@ Then, we can open the Hxd Hex Editor and start modifying.
 
 Don't panic, **we use Ctrl+F (or "Search" under the "Edit" menu) to open the search interface:**
 
-[Find](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/6.png)
+![Find](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/6.png)
 
 **After inputting two "::", select "all" in "Find Directory", and finally, click the "Search All" button.**
 
@@ -88,25 +90,25 @@ Let's switch to DA_BloodCode_JounoRokugai, because this blood code has an E+ att
 
 ![Find](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/8.png)
 
-We can click on the entry in the search results to quickly locate, then we find ECharacterAttributeRank::D_Plus, pay attention, and select from after ::, and avoid copying to the last four digits (20 00 00 00 or 16 00 00 00 or 1B 00 00 00)
+**We can click on the entry in the search results to quickly locate, then we find ECharacterAttributeRank::D_Plus, pay attention, and select from after ::, and avoid copying to the last four digits (20 00 00 00 or 16 00 00 00 or 1B 00 00 00)**
 
 [https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/9.png](Copy)
 
 ![Don't need care that.](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/10.png)
 
-Then we go back to DA_JinkakuArticle_Gauntlet9, find D_Plus, also select it, and then Ctrl+V, replace. When you replace it successfully, the text will turn red and the message box will not pop up.
+**Then we go back to DA_JinkakuArticle_Gauntlet9, find D_Plus, also select it, and then Ctrl+V, replace. When you replace it successfully, the text will turn red and the message box will not pop up.**
 
 ![paste](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/11.png)
 
 Now you can save it, which means success.
 
-Repeat the above operation, copy S replacement from DA_BloodCode_DLC_Hannibal and S_Plus replacement from DA_BloodCode_DLC_Strength, and we can happily end.
+**Repeat the above operation, copy S replacement from DA_BloodCode_DLC_Hannibal and S_Plus replacement from DA_BloodCode_DLC_Strength, and we can happily end.**
 
 ![Paste all!](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/8.png)
 
 When you have all changed, the file should be as follows:
 
-Then save! This file is ready! Go pack now!
+Then save! This file is ready! **Go pack now!**See:[https://github.com/KarbonAKitt/CVWiki/wiki/Packaging-Your-Mod](https://github.com/KarbonAKitt/CVWiki/wiki/Packaging-Your-Mod)
 
 ![Package!](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/13.png)
 
@@ -116,13 +118,13 @@ Now go to the game.
 
 ![ummm...](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/14.png)
 
-As you can see, the effect is not ideal... the content of our replacement has become confusing, and some equipment is indeed the case, but if you follow this tutorial to replace the blood code, there is no problem.
+**As you can see, the effect is not ideal... the content of our replacement has become confusing, and some equipment is indeed the case, but if you follow this tutorial to replace the blood code, there is no problem.**
 
 This is all, pay attention to the following issues:
 
-Plus can only be replaced with Plus, and ordinary ones can only be replaced with ordinary ones. This is a problem of position offset.
+**Plus can only be replaced with Plus, and ordinary ones can only be replaced with ordinary ones. This is a problem of position offset.**
 
-Avoid 20 00 00 00 or 16 00 00 00 or 1B 00 00 00.
+**Avoid 20 00 00 00 or 16 00 00 00 or 1B 00 00 00.**
 
 
 
