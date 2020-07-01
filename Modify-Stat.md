@@ -18,7 +18,7 @@ This time we demonstrate how to modify the eclipse minions, this is located in: 
 
 ![The exported file](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/2.png)
 
-**We need two files, uasset (index) and uexp (data?),** ** and the target of our modification will always start with "DA_", please ignore "BP_", because I don't know how to explain those files.**
+**We need two files, uasset (index) and uexp (data?), and the target of our modification will always start with "DA_", please ignore "BP_", because I don't know how to explain those files.**
 
 Copy these two files, and then create a package Mod file path, used to cover the original file of the game, this file path should be like this:
 
@@ -27,6 +27,28 @@ Super_Venous_Claw_1_53_P\CodeVein\Content\Characters\Blueprints\Player\Jinkaku\G
 
 **In short, take it from where you took it. Note that the root directory of the file you extracted is "Game\", but in fact we need "CodeVein\Content\"**
 
-3.png
+![Your established path](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/3.png)
 
+Then, we can open the Hxd Hex Editor and start modifying.
 
+![HxD](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/4.png)
+
+3. Replace content
+
+We only open uasset (uexp guarantees compatibility for subsequent version updates),
+
+![Open the uasset file](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/5.png)
+
+Don't panic, we use Ctrl+F (or "Search" under the "Edit" menu) to open the search interface:
+
+6.png
+
+After inputting two "::", select "all" in "Find Directory", and finally, click the "Search All" button.
+
+7.png
+
+You can see the result at the bottom, which is what we want to modify.
+
+The way to refer to objects in C++ is ::, so we can replace these sub-references.
+
+Note: As you can see, these references are not repeated, because this is not the actual attribute value definition, so when you replace C_Plus with S_Plus, the game will replace all C+ of the equipment with S+, whether it is in The attribute is still required.
