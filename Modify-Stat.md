@@ -112,7 +112,7 @@ Then save! This file is ready! **Go pack now!**See:[https://github.com/KarbonAKi
 
 ![Package!](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/13.png)
 
-Why are there three files for packaging? Because HxD will help you back up, please delete the uasset file it backs up.
+**Why are there three files for packaging? Because HxD will help you back up, please delete the uasset file it backs up.**
 
 Now go to the game.
 
