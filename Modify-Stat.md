@@ -108,7 +108,7 @@ Now you can save it, which means success.
 
 When you have all changed, the file should be as follows:
 
-Then save! This file is ready! **Go pack now!**See:[https://github.com/KarbonAKitt/CVWiki/wiki/Packaging-Your-Mod](https://github.com/KarbonAKitt/CVWiki/wiki/Packaging-Your-Mod)
+Then save! This file is ready! **Go pack now!**See:[https://github.com/KarbonAKitt/CVWiki/wiki/Packaging-Your-Mod#prepping-folders-for-the-pak](https://github.com/KarbonAKitt/CVWiki/wiki/Packaging-Your-Mod#prepping-folders-for-the-pak
 
 ![Package!](https://github.com/HaoJun0823/CODEVEIN-Mod-Guide/blob/master/13.png)
 
